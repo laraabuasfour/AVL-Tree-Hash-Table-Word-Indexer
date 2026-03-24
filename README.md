@@ -1,7 +1,5 @@
 # AVL-Tree-Hash-Table-Word-Indexer
 
-# AVL Tree and Hash Table Word Indexer
-
 This project was developed for the Data Structures and Algorithms course (COMP2421).
 
 The program reads words from a text file and indexes them using:
